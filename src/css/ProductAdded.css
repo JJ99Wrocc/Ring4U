@@ -18,7 +18,7 @@
     background:linear-gradient(145deg, #0a0a0a, #1a1a1a) !important;
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
-    border-radius: 24px; /* Nowoczesne, ale nie za obłe */
+   border-radius: 20px !important;
     border: 1px solid rgba(140, 76, 76, 0.1);
     /* Soft shadow zamiast twardego 3px 3px */
     box-shadow: 0 20px 40px rgba(0,0,0,0.15);
@@ -39,7 +39,7 @@
 
 .close-btn {
     position: absolute;
-    top: -10px !important;
+    top: 10px !important;
     right: 5px !important;
 
     width: 40px;
@@ -54,6 +54,7 @@
     background: #bc9600 !important;
     cursor: pointer;
     transition: 0.3s;
+    z-index: 1500 !important;
 }
 
 .close-btn:hover {
@@ -167,3 +168,35 @@
    
     .product-img { width: 110px !important; height: 110px !important; }
  }
+
+ /* Powiadomienie "ProductAdded" zawsze na aktualnym ekranie */
+.product-added-modal,
+.product-added-toast,
+.product-added-overlay {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 9999;
+  max-width: 92vw;
+}
+
+/* Jeśli to ma być pasek / dymek np. na dole lub u góry aktualnego widoku na telefonie: */
+.product-added-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 16px; /* lub top: 16px; */
+  z-index: 9999;
+}
+
+/* Lightbox też powinien być fixed, żeby nie uciekał przy scrollu */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.75);
+}

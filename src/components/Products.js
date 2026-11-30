@@ -13,7 +13,7 @@ import BranzoletkiStal from '../data/BransoletHandStal';
 import BranzoletkiFake from '../data/BransoletHandFake';
 import PierścionkiStal from '../data/RingSteel';
 import PierścionkiFake from '../data/BransoletFootFake';
-import ProducDetail from './ProductDetail';
+// import ProducDetail from './ProductDetail';
 
 // import products from './Products';
 import '../css/index.css';
