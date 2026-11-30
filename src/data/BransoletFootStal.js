@@ -307,7 +307,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34441",
     "name": "Bransoletka na stopę - Stal - Z cyrkoniami",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-serca-cyrkonie-bst1700.html",
@@ -334,7 +334,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34442",
     "name": "Bransoletka na stopę - Stal - Serce",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-serce-bst1701.html",
     "image": "https://hurt.ecarla.pl/203167-large_default/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-serce-bst1701.jpg",
@@ -359,7 +359,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34443",
     "name": "Bransoletka na stopę - Stal - Kryształowe kólki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-perelki-kulki-bst1702.html",
@@ -486,7 +486,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34448",
     "name": "Bransoletka na stopę - Stal - 3mm taśma",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-zylka-3mm-tasma-bst1707.html",
@@ -539,7 +539,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34450",
     "name": "Podwójna bransoletka na stopę - Stal - Mini perełki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/podwojna-bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-zylka-bst1709.html",
@@ -719,7 +719,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34431",
     "name": "Podwójna bransoletka na stopę stal szlachetna pozłacana 14k złotem, kwiatki BST1720",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/podwojna-bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-kwiatki-bst1720.html",
@@ -898,7 +898,7 @@ const branzoletkiStopyStal = [
   {
     "id": "34438",
     "name": "Bransoletka na stopę - Stal - Kolorowe serca",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal","subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki-na-stope/bransoletka-na-stope-stal-szlachetna-pozlacana-14k-zlotem-kolorowe-serca-bst1718.html",

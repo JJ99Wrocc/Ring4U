@@ -1,4 +1,5 @@
 import React, { useContext, useEffect, useState, useMemo } from 'react';
+import { createPortal } from 'react-dom';
 import { CartContext } from './CartContext';
 import { FavoritesContext } from './FavoriteContext';
 import { Link, useParams } from 'react-router-dom';
@@ -338,13 +339,47 @@ const AllProducts = ({ category }) => {
             )}
 
             {/* LIGHTBOX / POWIĘKSZENIE ZDJĘCIA */}
-            {selectedImage && (
-                <div className="lightbox-overlay" onClick={() => setSelectedImage(null)}>
-                    <div className="lightbox-content">
+            {selectedImage && createPortal(
+                <div
+                    className="lightbox-overlay"
+                    style={{
+                        position: "fixed",
+                        top: 0,
+                        left: 0,
+                        right: 0,
+                        bottom: 0,
+                        width: "100vw",
+                        height: "100vh",
+                        zIndex: 99999,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        backgroundColor: "rgba(0, 0, 0, 0.75)",
+                        padding: "12px",
+                        overflowY: "auto",
+                    }}
+                    onClick={() => setSelectedImage(null)}
+                >
+                    <div
+                        className="lightbox-content"
+                        style={{
+                            position: "relative",
+                            top: "auto",
+                            left: "auto",
+                            right: "auto",
+                            bottom: "auto",
+                            transform: "none",
+                            margin: "0 auto",
+                            maxHeight: "90vh",
+                            overflowY: "auto",
+                        }}
+                        onClick={(e) => e.stopPropagation()}
+                    >
                         <button className="close-btn" onClick={() => setSelectedImage(null)}>×</button>
                         <img src={selectedImage} alt="Powiększenie" />
                     </div>
-                </div>
+                </div>,
+                document.body
             )}
         </section>
     

@@ -54,8 +54,8 @@ const necklaceStal = [
  {
     "id": "34647",
     "name": " Naszyjnik stal chirurgiczna -  BIALA PERLA",
-    "price": "72.76 zł",
-    "oldPrice": "84.99 zł",
+    "price": "79,99 zł",
+    "oldPrice": "99.99 zł",
     "category": "stal",
     subCategory: "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-perelka-nst2371.html",
@@ -218,7 +218,7 @@ const necklaceStal = [
   {
     id: "33585",
     name: "Naszyjnik stal chirurgiczna - SKRZYDŁO ANIOŁA",
-    price: "74.99 zł",
+    price: "79.99 zł",
     oldPrice: "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -313,7 +313,7 @@ const necklaceStal = [
   {
     "id": "34155",
     "name": " Naszyjnik stal chirurgiczna -  PALĄCE SŁOŃCE",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     
     "category": "stal",
     "subCategory": "pozlacane",
@@ -385,7 +385,7 @@ const necklaceStal = [
   {
     "id": "34162",
     "name": " Naszyjnik stal chirurgiczna -  BIAŁA PERŁA",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     
     "category": "stal",
     "subCategory": "pozlacane",
@@ -546,7 +546,7 @@ const necklaceStal = [
   {
     "id": "34392",
     "name": " Naszyjnik stal chirurgiczna -  ŻYŁKI",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -790,7 +790,7 @@ const necklaceStal = [
   },{
     "id": "34629",
     "name": " Naszyjnik stal chirurgiczna -  MEGA KROPLA",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-zawieszka-kropla-nst2326.html",
@@ -840,7 +840,7 @@ const necklaceStal = [
   {
     "id": "34635",
     "name": " Naszyjnik stal chirurgiczna -  NIEZAPOMINALNY",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -893,7 +893,7 @@ const necklaceStal = [
   {
     "id": "34639",
     "name": " Naszyjnik stal chirurgiczna -  LIŚCIE",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -1271,7 +1271,7 @@ const necklaceStal = [
     "id": "34366",
     "name": " Naszyjnik stal chirurgiczna -  MIŁOSNE PRAGNIENIA",
     "price": " 64.99 zł",
-    "oldPrice": " 74.99 zł",
+    "oldPrice": " 79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-serce-cyrkonie-nst2316.html",
@@ -1319,7 +1319,7 @@ const necklaceStal = [
   {
     "id": "34600",
     "name": " Naszyjnik stal chirurgiczna -  STRZAŁA AMORA",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1389,7 +1389,7 @@ const necklaceStal = [
 {
     "id": "34641",
     "name": " Naszyjnik stal chirurgiczna -  SERCE MAT PERŁOWE",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1408,7 +1408,7 @@ const necklaceStal = [
   {
     "id": "34642",
     "name": " Naszyjnik stal chirurgiczna -  SERCA PEREŁKOWE",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-serca-perelkowe-nst2340.html",
@@ -1488,7 +1488,7 @@ const necklaceStal = [
   {
     "id": "34634",
     "name": " Naszyjnik stal chirurgiczna -  BIAŁE SERCE MAT",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1563,7 +1563,7 @@ const necklaceStal = [
   {
     "id": "34631",
     "name": " Naszyjnik stal chirurgiczna -  MEGA PERŁA",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-serca-nst2328.html",
@@ -1588,7 +1588,7 @@ const necklaceStal = [
     "id": "34628",
     "name": " Naszyjnik stal chirurgiczna -  PODWÓJCE SERCA",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-podwojne-serce-z-krysztalem-nst2373.html",
@@ -1663,7 +1663,7 @@ const necklaceStal = [
 {
     "id": "34606",
     "name": " Naszyjnik stal chirurgiczna -  MIŁOSNE PRZYWIĄZANIE",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1689,7 +1689,7 @@ const necklaceStal = [
 {
     "id": "34610",
     "name": " Naszyjnik stal chirurgiczna -  DLA UKOCHANEJ",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1932,7 +1932,7 @@ const necklaceStal = [
     id: "34061",
     name: "Naszyjnik stal chirurgiczna - BIAŁE SERCA",
     price: "64.99 zł",
-    oldPrice: "74.99 zł",
+    oldPrice: "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     url: "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-perlowe-serce-nst2335.html",
@@ -2437,7 +2437,7 @@ const necklaceStal = [
 {
     "id": "34105",
     "name": " Naszyjnik stal chirurgiczna -  KONICZYNKI",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     
     "category": "stal",
     "subCategory": "kwiaty",
@@ -2555,7 +2555,7 @@ const necklaceStal = [
     "id": "34099",
     "name": " Naszyjnik stal chirurgiczna -  KONICZYNA BIAŁA MATOWA",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
      "subCategory": "kwiaty",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-cyrkonie-koniczynka-nst2292.html",
@@ -2655,7 +2655,7 @@ const necklaceStal = [
     "id": "34103",
     "name": " Naszyjnik stal chirurgiczna -  KONICZYNA FIOLETOWA",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
      "subCategory": "kwiaty",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-cyrkonie-koniczynka-kwiat-fiolet-nst2290.html",
@@ -3346,7 +3346,7 @@ const necklaceStal = [
 {
   id: "981",
   name: "Naszyjnik stal chirurgiczna - ŻÓŁWIK",
-  price: "74.99 zł",
+  price: "79.99 zł",
   category: "stal",
   subCategory: "srebro",
   url: "/product/981",

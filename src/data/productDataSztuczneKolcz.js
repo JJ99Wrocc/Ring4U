@@ -1831,7 +1831,7 @@
   {
     "id": "32152",
     "name": "KORONA Z SERCEM BIAŁE",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     category: "sztuczne",
     subCategory: "wiszace",
     "image": "https://hurt.ecarla.pl/190884-large_default/kolczyki-wiszace-krysztalki-srebrne-k979s.jpg",
@@ -2065,7 +2065,7 @@
 { 
     id: "26041",    
     name: "WISZACE KRYSZTAŁKI",
-    price: "74.99 zł", 
+    price: "79.99 zł", 
     category: "sztuczne",
         subCategory: "wiszace",
     image: "https://hurt.ecarla.pl/153782-large_default/kolczyki-krysztalowe-k1622z.jpg",
@@ -2088,7 +2088,7 @@
    { 
     id: "26015",    
     name: "OZDOBNE",
-    price: "72.99 zł", 
+    price: "79.99 zł", 
     category: "sztuczne",
         subCategory: "wiszace",
     image: "https://hurt.ecarla.pl/153723-large_default/kolczyki-ozdobne-k1624s.jpg",
@@ -2180,7 +2180,7 @@
      { 
         id: "19796", 
         name: "VINTAGE Z KOKARDKĄ",
-        price: "72.99 zł", 
+        price: "79.99 zł", 
         category: "sztuczne",
         subCategory: "wiszace",
         image: "https://hurt.ecarla.pl/127603-large_default/kolczyki-vintage-z-kokardka-jasne-k1577.jpg",
@@ -2226,7 +2226,7 @@
     { 
         id: "19800", 
         name: "ZJAWISKOWE",
-        price: "72.99 zł", 
+        price: "79.99 zł", 
         category: "sztuczne",
         subCategory: "wiszace",
         image: "https://hurt.ecarla.pl/127620-large_default/kolczyki-dlugie-k1581.jpg",
@@ -2297,7 +2297,7 @@
     { 
     id: "25906",    
     name: "DŁUGIE OZDOBNE",
-    price: "72.99 zł", 
+    price: "79.99 zł", 
     category: "sztuczne",
         subCategory: "wiszace",
     image: "https://hurt.ecarla.pl/153145-large_default/kolczyki-dlugie-ozdobne-k1632s.jpg",
@@ -2563,7 +2563,7 @@
 { 
     id: "31259",    
     name: "KWIATY RÓŻYCZKI RÓŻ",
-    price: "72.99 zł", 
+    price: "79.99 zł", 
     oldPrice: "89.99 zł",
     category: "sztuczne",
     "subCategory": "kwiaty",
@@ -2591,7 +2591,7 @@
 { 
     id: "31260",    
     name: "KWIATY RÓŻYCZKI KREMOWE",
-    price: "72.99 zł", 
+    price: "79.99 zł", 
     category: "sztuczne",
     "subCategory": "kwiaty",
     image: "https://hurt.ecarla.pl/184720-large_default/kolczyki-wiszace-efektowne-koronkowe-kwiat-kremowa-roza-sztyft-k1708.jpg",
@@ -2664,7 +2664,7 @@
 },{
       "id": "32384",
       "name": "KWIATY Z PERŁAMI 4,6 x 10,6 cm ",
-      "price": "72.99",
+      "price": "79.99",
       "oldPrice": "89.99",
       category: "sztuczne",
       "subCategory": "kwiaty",
@@ -2804,7 +2804,7 @@
     {
         "id": "33848",
       "name": "PERŁOWE KWIATKI",
-      "price": "72.99zł",
+      "price": "79.99zł",
       "category": "sztuczne",
       "subCategory": "kwiaty",
       "image": "https://hurt.ecarla.pl/200140-large_default/kolczyki-wiszace-efektowne-tiulowe-z-perelkami-biale-sztyft-k1724.jpg",
@@ -2871,7 +2871,7 @@
     {
       "id": "33853",
       "name": "KWIATY RÓŻYCZKI",
-      "price": "74.99 zł",
+      "price": "79.99 zł",
       "category": "sztuczne",
       "subCategory": "kwiaty",
       "image": "https://hurt.ecarla.pl/200135-large_default/kolczyki-wiszace-kola-efektowne-tiulowe-rozowe-kwiaty-perelki-k1732.jpg",
@@ -2920,7 +2920,7 @@
     {
         "id": "34288",
         "name": "CZARNE DZWONECZKI",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "oldPrice": "89.99 zł",
         "category": "sztuczne",
         "subCategory": "kwiaty",
@@ -3745,7 +3745,7 @@
 { 
     id: "14766", 
     name: "KWADRATOWE KÓŁKA",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczne",
         subCategory: "uchu", 
     image: "https://hurt.ecarla.pl/104714-large_default/kolczyki-zlote-kolka-k1196.jpg",
@@ -3812,7 +3812,7 @@
     {
         id: "20322",
         name: "LISTKI",
-        price: "74.99 zł",
+        price: "79.99 zł",
         category: "sztuczne",
         subCategory: "uchu",
         image: "https://hurt.ecarla.pl/130135-large_default/-kolczyki-delikatne-listki-krysztalki-k1591.jpg",
@@ -4032,7 +4032,7 @@
   { 
     id: "26882",    
     name: "WIANUSZEK CYRKONIA",
-    price: "74.99 zł", 
+    price: "79.99 zł", 
     category: "sztuczne",
         subCategory: "uchu",
     image: "https://hurt.ecarla.pl/158683-large_default/kolczyki-sztyfty-wianuszki-cyrkonie-kwiatek-k1672.jpg",
@@ -4058,7 +4058,7 @@
   { 
     id: "26884",    
     name: "WIANEK KWIATUSZKI",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczne",
         subCategory: "uchu", 
     image: "https://hurt.ecarla.pl/158732-large_default/kolczyki-sztyfty-wianki-cyrkonie-kwiatuszki-kolor-k1674.jpg",

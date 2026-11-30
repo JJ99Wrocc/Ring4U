@@ -1414,7 +1414,7 @@
 {
     "id": "23745",
     name:" Kolczyki ze stali - Czarna perła",
-    "price": "74.99 zł",
+    "price": "79.99zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "/product/23745",
@@ -1592,7 +1592,7 @@
     "id": "34323",
     name:" Kolczyki ze stali - w kształcie U",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99zł",
     "category": "stal",
     "subCategory": "platerowane",
     "url": "/product/34323",
@@ -4536,7 +4536,7 @@
     {
     "id": "34353",
     name:" Kolczyki ze stali - Wiszące trzylistna koniczyna",
-    "price": "74.99 zł",
+    "price": "79.99zł",
     "category": "stal",
     "subCategory": "kwiaty",
     "url": "/product/34353",
@@ -5605,7 +5605,7 @@
   {
     "id": "34484",
     name:" Kolczyki ze stali - Serca wzorki",
-    "price": "74.99 zł",
+    "price": "79.99zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34484",
@@ -5623,7 +5623,7 @@
     {
     "id": "34486",
     name:" Kolczyki ze stali - Okrągłe serca",
-    "price": "74.99 zł",
+    "price": "79.99zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34486",
@@ -5680,7 +5680,7 @@
   {
     "id": "34654",
     name:" Kolczyki ze stali - Różowe perełki",
-    "price": "74.99 zł",
+    "price": "79.99zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34654",

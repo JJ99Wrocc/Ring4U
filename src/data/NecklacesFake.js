@@ -1364,7 +1364,7 @@ const necklacesFake = [
   {
     id: "2190",
     name: "Naszyjnik - Kolia - Cristallo",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "/product/2190",
@@ -1482,7 +1482,7 @@ const necklacesFake = [
   {
     id: "3870",
     name: "Naszyjnik - Kolia - Czarny siateczka",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "/product/3870",
@@ -1504,7 +1504,7 @@ const necklacesFake = [
   {
     id: "4221",
     name: "Naszyjnik - Kolia - Diadem biały N73B",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "/product/4221",
@@ -1552,7 +1552,7 @@ const necklacesFake = [
    {
     id: "4754",
     name: "Naszyjnik - Kolia - Soft pastel",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "/product/4754",
@@ -1629,7 +1629,7 @@ const necklacesFake = [
     {
       id: "5246",
       name: "Naszyjnik - Kolia - Czarna",
-      price: "74.99 zł",
+      price: "79.99 zł",
       oldPrice: "84.99 zł",
       category: "sztuczna",
       subCategory: "kolia",
@@ -1776,7 +1776,7 @@ const necklacesFake = [
     id: "5620",
     name: "Naszyjnik - Kolia - Kolorowy Kryształ",
     price: "64.99 zł",
-    oldPrice: "74.99 zł",
+    oldPrice: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "/product/5620",
@@ -1894,7 +1894,7 @@ const necklacesFake = [
   {
     id: "33832",
     name: "Naszyjnik - Kolia - Jarmarkowe kryształy",
-    price: "72.99zł",
+    price: "79.99zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "https://hurt.ecarla.pl/pl/naszyjniki/efektowny-naszyjnik-kolia-kolorowe-krysztaly-n1087kol.html",
@@ -2077,7 +2077,7 @@ const necklacesFake = [
   {
     id: "32111",
     name: "Naszyjnik - Kolia - Kremowo-złoty",
-    price: "74.99 zł",
+    price: "79.99 zł",
     category: "sztuczna",
     subCategory: "kolia",
     url: "https://hurt.ecarla.pl/pl/naszyjniki-kolie/kolia-naszyjnik-kremowo-zlota-duja-n162b.html",
@@ -2200,7 +2200,7 @@ const necklacesFake = [
     id: "4644",
     name: "Naszyjnik - Fashion - Kule srebrne",
     price: "64.99 zł",
-    oldPrice: "74.99 zł",
+    oldPrice: "79.99 zł",
     category: "sztuczna",
     subCategory: "fashion",
     url: "/product/4644",

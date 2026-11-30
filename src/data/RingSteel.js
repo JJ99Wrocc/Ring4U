@@ -3,7 +3,7 @@ const PierścionekStal = [
    {
     "id": "21726-2241",
     "name": "Pierścionek - Stal - Serce Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst829.html",
@@ -26,7 +26,7 @@ const PierścionekStal = [
   {
     "id": "21726-2242",
     "name": "Pierścionek - Stal - Serce Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst829.html",
@@ -49,7 +49,7 @@ const PierścionekStal = [
   {
     "id": "21733-2278",
     "name": "Pierścionek - Stal - Żółta cyrkonia Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -72,7 +72,7 @@ const PierścionekStal = [
   {
     "id": "21194-2113",
     "name": "Pierścionek - Stal - Mini cyrkonia Rozmiar: US7 EU14",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst806.html",
@@ -93,7 +93,7 @@ const PierścionekStal = [
   {
     "id": "21194-2114",
     "name": "Pierścionek - Stal - Mini cyrkonia Rozmiar: US8 EU17",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst806.html",
@@ -198,7 +198,7 @@ const PierścionekStal = [
   {
     "id": "21726-2243",
     "name": "Pierścionek - Stal - Serce Rozmiar: US5 EU8",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst829.html",
@@ -221,7 +221,7 @@ const PierścionekStal = [
   {
     "id": "21726-2244",
     "name": "Pierścionek - Stal - Serce Rozmiar: US9 EU20",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -245,7 +245,7 @@ const PierścionekStal = [
   {
     "id": "21733-2276",
     "name": "Pierścionek - Stal - Żółta cyrkonia Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst835.html",
@@ -266,7 +266,7 @@ const PierścionekStal = [
   {
     "id": "21733-2277",
     "name": "Pierścionek - Stal - Żółta cyrkonia Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst835.html",
@@ -311,7 +311,7 @@ const PierścionekStal = [
   {
     "id": "33780",
     "name": "Pierścionek - Stal - Cyrkoniowe niebo",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-szlachetna-platerowana-14k-zlotem-z-cyrkoniami-pst919.html",
@@ -396,7 +396,7 @@ const PierścionekStal = [
     {
     "id": "32782",
     "name": "Pierścionek - Stal - Mini cyrkonie Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/gold-plated-surgical-steel-ring-gold-plated-pst954.html",
@@ -416,7 +416,7 @@ const PierścionekStal = [
     {
     "id": "32782",
     "name": "Pierścionek - Stal - Mini cyrkonie Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/gold-plated-surgical-steel-ring-gold-plated-pst954.html",
@@ -436,7 +436,7 @@ const PierścionekStal = [
     {
     "id": "32782",
     "name": "Pierścionek - Stal - Mini cyrkonie Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/gold-plated-surgical-steel-ring-gold-plated-pst954.html",
@@ -456,7 +456,7 @@ const PierścionekStal = [
     {
     "id": "32782",
     "name": "Pierścionek - Stal - Mini cyrkonie Rozmiar: US9 EU20",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/gold-plated-surgical-steel-ring-gold-plated-pst954.html",
@@ -478,7 +478,7 @@ const PierścionekStal = [
     "id": "32281",
     "name": "Pierścionek - Stal - Biała Koniczyna 7mm - Regulowana",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
    "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-szlachetna-platerowana-14k-zlotem-6mm-pst903b.html",
@@ -526,7 +526,7 @@ const PierścionekStal = [
   {
     "id": "21194-2115",
     "name": "Pierścionek - Stal - Mini cyrkonia Rozmiar: US9 EU20",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst806.html",
@@ -547,7 +547,7 @@ const PierścionekStal = [
   {
     "id": "21194-2116",
     "name": "Pierścionek - Stal - Mini cyrkonia Rozmiar: US6 EU11",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst806.html",
@@ -655,7 +655,7 @@ const PierścionekStal = [
   {
     "id": "23192",
     "name": "Pierścionek - Stal - Nieskończoność ",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -716,7 +716,7 @@ const PierścionekStal = [
   {
     "id": "25525-2483",
     "name": "Pierścionek - Stal - Biała cyrkonia Rozmiar: US7 EU14",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-z-cyrkonia-pst894b.html",
@@ -737,7 +737,7 @@ const PierścionekStal = [
   {
     "id": "25525-2484",
     "name": "Pierścionek - Stal - Biała cyrkonia Rozmiar: US6 EU11",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "oldPrice": "92.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -759,7 +759,7 @@ const PierścionekStal = [
   {
     "id": "25525-2485",
     "name": "Pierścionek - Stal - Biała cyrkonia Rozmiar: US8 EU17",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-z-cyrkonia-pst894b.html",
@@ -864,7 +864,7 @@ const PierścionekStal = [
   {
     "id": "26872-2522",
     "name": "Pierścionek - Stal - Żyłka 5mm Rozmiar: US7 EU14",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-pozlacany-stal-chirurgiczna-platerowana-zlotem-pst925.html",
@@ -884,8 +884,8 @@ const PierścionekStal = [
   {
     "id": "26872-2523",
     "name": "Pierścionek - Stal - Żyłka 5mm Rozmiar: US8 EU17",
-    "price": "72.99 zł",
-    "oldPrice": "82.99 zł",
+    "price": "79.99 zł",
+    "oldPrice": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-pozlacany-stal-chirurgiczna-platerowana-zlotem-pst925.html",
@@ -905,7 +905,7 @@ const PierścionekStal = [
   {
     "id": "26872-2524",
     "name": "Pierścionek - Stal - Żyłka 5mm Rozmiar: US9 EU20",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-pozlacany-stal-chirurgiczna-platerowana-zlotem-pst925.html",
@@ -925,7 +925,7 @@ const PierścionekStal = [
   {
     "id": "26872-2525",
     "name": "Pierścionek - Stal - Żyłka 5mm Rozmiar: US6 EU11",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-pozlacany-stal-chirurgiczna-platerowana-zlotem-pst925.html",
@@ -1046,7 +1046,7 @@ const PierścionekStal = [
     {
     "id": "30619",
     "name": "Pierścionek - Stal - Muszelki - Regulowany ",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-regulowany-pst939.html",
@@ -1422,7 +1422,7 @@ const PierścionekStal = [
     {
     "id": "19027-1776",
     "name": "Pierścionek - Stal - Falowane cyrkonie Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst725.html",
@@ -1443,7 +1443,7 @@ const PierścionekStal = [
   {
     "id": "19027-1777",
     "name": "Pierścionek - Stal - Falowane cyrkonie Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst725.html",
@@ -1464,7 +1464,7 @@ const PierścionekStal = [
   {
     "id": "19027-1778",
     "name": "Pierścionek - Stal - Falowane cyrkonie Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst725.html",
@@ -1485,7 +1485,7 @@ const PierścionekStal = [
   {
     "id": "19027-1779",
     "name": "Pierścionek - Stal - Falowane cyrkonie Rozmiar: US9 EU20",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst725.html",
@@ -2033,7 +2033,7 @@ const PierścionekStal = [
            {
         "id": "19874",
             "name": "Pierścionek - Stal - Poroże jelenia Rozmiar: US6 EU11 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-chirurgiczna-platerowana-zlotem-pst753.html",
@@ -2054,7 +2054,7 @@ const PierścionekStal = [
         {
         "id": "19874",
             "name": "Pierścionek - Stal - Poroże jelenia Rozmiar: US9 EU20 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-chirurgiczna-platerowana-zlotem-pst753.html",
@@ -2079,7 +2079,7 @@ const PierścionekStal = [
         {
         "id": "19874",
             "name": "Pierścionek - Stal - Poroże jelenia Rozmiar:US8 EU17",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/copy-of-pierscionek-stal-chirurgiczna-platerowana-zlotem-pst753.html",
@@ -2100,7 +2100,7 @@ const PierścionekStal = [
         {
         "id": "19874",
             "name": "Pierścionek - Stal - Poroże jelenia Rozmiar: US7 EU14",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "oldPrice": "84.99 zł",
         "category": "stal",
         "subCategory": "srebro",
@@ -2122,7 +2122,7 @@ const PierścionekStal = [
     {
         "id": "19875",
             "name": "Pierścionek - Stal - Kwiatek Rozmiar:US6 EU11 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-bialym-zlotem-pst757.html",
@@ -2143,7 +2143,7 @@ const PierścionekStal = [
     {
         "id": "19875",
             "name": "Pierścionek - Stal - Kwiatek Rozmiar: US9 EU20 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-bialym-zlotem-pst757.html",
@@ -2164,7 +2164,7 @@ const PierścionekStal = [
     {
         "id": "19875",
             "name": "Pierścionek - Stal - Kwiatek Rozmiar:US8 EU17 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-bialym-zlotem-pst757.html",
@@ -2184,7 +2184,7 @@ const PierścionekStal = [
     {
         "id": "19875",
             "name": "Pierścionek - Stal - Kwiatek Rozmiar:US7 EU14 ",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "srebro",
         "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-bialym-zlotem-pst757.html",
@@ -2291,7 +2291,7 @@ const PierścionekStal = [
   {
     "id": "19889-1931",
     "name": "Pierścionek - Stal - Klasa Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst771.html",
@@ -2311,7 +2311,7 @@ const PierścionekStal = [
   {
     "id": "19889-1932",
     "name": "Pierścionek - Stal - Klasa Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst771.html",
@@ -2331,7 +2331,7 @@ const PierścionekStal = [
   {
     "id": "19889-1933",
     "name": "Pierścionek - Stal - Klasa Rozmiar: US9 EU20",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst771.html",
@@ -2412,7 +2412,7 @@ const PierścionekStal = [
         {
     "id": "20372-2001",
     "name": "Pierścionek - Stal - Duża cyrkonia Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst791.html",
@@ -2432,7 +2432,7 @@ const PierścionekStal = [
   {
     "id": "20372-2002",
     "name": "Pierścionek - Stal - Duża cyrkonia Rozmiar: US9 EU20",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "fashion",
@@ -2453,7 +2453,7 @@ const PierścionekStal = [
   {
     "id": "20372-2004",
     "name": "Pierścionek - Stal - Duża cyrkonia Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst791.html",
@@ -2473,7 +2473,7 @@ const PierścionekStal = [
   {
     "id": "20372-2338",
     "name": "Pierścionek - Stal - Duża cyrkonia Rozmiar: US10 EU22",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst791.html",
@@ -2494,7 +2494,7 @@ const PierścionekStal = [
          {
     "id": "24994-2436",
     "name": "Pierścionek - Stal - Kwadrat cyrkoni Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst908.html",
@@ -2515,7 +2515,7 @@ const PierścionekStal = [
   {
     "id": "24994-2437",
     "name": "Pierścionek - Stal - Kwadrat cyrkoni Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-chirurgiczna-platerowana-zlotem-pst908.html",
@@ -2968,7 +2968,7 @@ const PierścionekStal = [
         {
         "id": "21736-2285",
         "name": "Pierścionek - Stal - Malina Rozmiar: US7 EU14",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "fashion",
         "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-18k-zlotem-pst838r.html",
@@ -2989,7 +2989,7 @@ const PierścionekStal = [
     {
         "id": "21736-2287",
         "name": "Pierścionek - Stal - Malina Rozmiar: US6 EU11",
-        "price": "74.99 zł",
+        "price": "79.99 zł",
         "category": "stal",
         "subCategory": "fashion",
         "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-18k-zlotem-pst838r.html",
@@ -3951,7 +3951,7 @@ const PierścionekStal = [
   {
     "id": "19346",
     "name": "Pierścionek - Stal - Pierwsza gwiazdka",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-na-gumce-stal-chirurgiczna-pozlacana-pst738.html",
@@ -3971,7 +3971,7 @@ const PierścionekStal = [
   {
     "id": "25686",
     "name": "Pierścionek - Stal - Niebieska cyrkonia",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-z-niebieska-cyrkonia-pst918.html",
@@ -4033,7 +4033,7 @@ const PierścionekStal = [
   {
     "id": "21723-2227",
     "name": "Pierścionek - Stal - Diadem Rozmiar: US7 EU14",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst826.html",
@@ -4054,7 +4054,7 @@ const PierścionekStal = [
   {
     "id": "21723-2228",
    "name": "Pierścionek - Stal - Diadem Rozmiar: US8 EU17",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/gb/stainless-steel-jewelry/pierscionek-stal-szlachetna-platerowana-14k-zlotem-pst826.html",
@@ -4075,7 +4075,7 @@ const PierścionekStal = [
   {
     "id": "21723-2230",
     "name": "Pierścionek - Stal - Diadem Rozmiar: US6 EU11",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "fashion",
@@ -4147,7 +4147,7 @@ const PierścionekStal = [
     "id": "20770-2023",
     "name": "PIERŚCIONEK STAL CHIRURGICZNA PST414, Rozmiar: US9 EU20",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
     "subCategory": "klasyczne",
     "url": "https://hurt.ecarla.pl/gb/rings/pierscionek-stal-chirurgiczna-pst414.html",

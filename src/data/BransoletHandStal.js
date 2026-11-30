@@ -30,7 +30,7 @@ const BranzoletkiStal = [
   {
     "id": "29356",
     "name": "Bransoletka na rękę - Stal - Cięka kokardka",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/29356",
@@ -57,7 +57,7 @@ const BranzoletkiStal = [
     {
     "id": "34563",
     "name": "Bransoletka na rękę - Stal - Spiczaste serce",
-    "price": "16.61 zł",
+    "price": "99,99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-serce-bst1645.html",
@@ -275,7 +275,7 @@ const BranzoletkiStal = [
     "id": "34078",
     "name": "Bransoletka na rękę - Stal - Podwójne serce",
     "price": "62.99 zł",
-    "oldPrice": "72.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-podwojne-serce-bst1693.html",
@@ -326,7 +326,7 @@ const BranzoletkiStal = [
     {
     "id": "34591",
     "name": "Bransoletka na rękę - Stal - Kóleczkowe serca",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-serca-bst1740.html",
@@ -537,7 +537,7 @@ const BranzoletkiStal = [
     "id": "34564",
     "name": "Bransoletka na rękę - Stal - Serce masa perłowa",
     "price": "62.99 zł",
-    "oldPrice": "72.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-serce-bst1646.html",
@@ -563,7 +563,7 @@ const BranzoletkiStal = [
   {
     "id": "34565",
     "name": "Bransoletka na rękę - Stal - Cyrkoniowe serce",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-serce-bst1649.html",
@@ -615,7 +615,7 @@ const BranzoletkiStal = [
     {
     "id": "34559",
     "name": "Bransoletka na rękę - Stal - Rozlane serca",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -642,7 +642,7 @@ const BranzoletkiStal = [
    {
     "id": "34523",
     "name": "Bransoletka na rękę - Stal - Serce regulowane",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-obrecz-regulowana-serce-bst1647.html",
@@ -698,7 +698,7 @@ const BranzoletkiStal = [
   {
     "id": "34425",
     "name": "Bransoletka na rękę - Stal - Perłowe serca kuleczki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-serca-masa-perlowa-kuleczki-bst1736.html",
@@ -858,7 +858,7 @@ const BranzoletkiStal = [
     {
     "id": "34082",
     "name": "Bransoletka na rękę - Stal - Ażurowe serce z cyrkonią",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1049,7 +1049,7 @@ const BranzoletkiStal = [
   {
     "id": "34073",
     "name": "Bransoletka na rękę - Stal - Perły białe serce",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
@@ -1077,7 +1077,7 @@ const BranzoletkiStal = [
   {
     "id": "34074",
     "name": "Bransoletka na rękę - stal - Podwójne serca",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34074",
@@ -1104,8 +1104,8 @@ const BranzoletkiStal = [
   {
     "id": "34075",
     "name": "Bransoletka na rękę - Stal - Złote serduszka",
-    "price": "72.99 zł",
-    "oldPrice": "82.99 zł",
+    "price": "79.99 zł",
+    "oldPrice": "89.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34075",
@@ -1132,7 +1132,7 @@ const BranzoletkiStal = [
   {
     "id": "34076",
     "name": "Bransoletka na rękę - Stal - Perełki i złote serduszka",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34076",
@@ -1159,7 +1159,7 @@ const BranzoletkiStal = [
   {
     "id": "34077",
     "name": "Bransoletka na rękę - Stal - Podwójne serduszka i kryształki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "/product/34077",
@@ -1457,7 +1457,7 @@ const BranzoletkiStal = [
    {
     "id": "34108",
     "name": "Bransoletka na rękę - Stal - Podwójna koniczyna",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
@@ -1924,7 +1924,7 @@ const BranzoletkiStal = [
   {
     "id": "34592",
     "name": "Bransoletka na rękę - Stal - Różowe koniczyny",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "104.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
@@ -2029,7 +2029,7 @@ const BranzoletkiStal = [
     {
     "id": "34557",
     "name": "Bransoletka na rękę - Stal - Złote koniczyny",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "84.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
@@ -2106,7 +2106,7 @@ const BranzoletkiStal = [
     {
     "id": "34597",
     "name": "Bransoletka na rękę - Stal - Kwiaty lawendy",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-kwiatuszki-lawenda-bst1738.html",
@@ -2188,7 +2188,7 @@ const BranzoletkiStal = [
   {
     "id": "34111",
     "name": "Bransoletka na rękę - Stal - Ozdobna biała koniczyna",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
     "url": "/product/34111",
@@ -2215,7 +2215,7 @@ const BranzoletkiStal = [
   {
     "id": "34112",
     "name": "Bransoletka na rękę - Stal - Ozdobna czarna koniczyna",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
     "url": "/product/34112",
@@ -2270,7 +2270,7 @@ const BranzoletkiStal = [
     {
     "id": "33741",
     "name": "Bransoletka na rękę - Stal - Masa perłowa",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
     "url": "/product/33741",
@@ -2378,7 +2378,7 @@ const BranzoletkiStal = [
     {
     "id": "34527",
     "name": "Bransoletka na rękę - Stal - Dwie kólki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-regulowana-bst1745.html",
@@ -2429,8 +2429,8 @@ const BranzoletkiStal = [
   {
     "id": "34576",
     "name": "Bransoletka na rękę - Stal - Trzy ostre krople",
-    "price": "72.99 zł",
-    "oldPrice": "82.99 zł",
+    "price": "79.99 zł",
+    "oldPrice": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-krople-bst1665.html",
@@ -2560,7 +2560,7 @@ const BranzoletkiStal = [
   {
     "id": "34581",
     "name": "Bransoletka na rękę - Stal - Piórka",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "92.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -2587,7 +2587,7 @@ const BranzoletkiStal = [
   {
     "id": "34582",
     "name": "Podwójna bransoletka na rękę  -Stal - Skrzydło Asterixa",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/podwojna-bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-bst1671.html",
@@ -2613,7 +2613,7 @@ const BranzoletkiStal = [
   {
     "id": "34584",
     "name": "Bransoletka na rękę - Stal - Krzywa blaszka",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "94.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -3212,7 +3212,7 @@ const BranzoletkiStal = [
   {
     "id": "34508",
     "name": "Bransoletka na rękę - Stal - Żyłka 5mm",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-zylka-5mm-bst1637.html",
@@ -3238,7 +3238,7 @@ const BranzoletkiStal = [
     {
     "id": "34526",
     "name": "Bransoletka na rękę - Stal - Obręcz",
-    "price": "82.99 zł",
+    "price": "89.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-obrecz-regulowana-bst1652.html",
@@ -3264,7 +3264,7 @@ const BranzoletkiStal = [
     {
     "id": "34427",
     "name": "Bransoletka na rękę - Stal - Obręć",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "94.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
@@ -3344,7 +3344,7 @@ const BranzoletkiStal = [
     {
     "id": "34149",
     "name": "Bransoletka na rękę - Stal - Okręgi",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
 
     "category": "stal",
     "subCategory": "pozlacane",
@@ -3427,7 +3427,7 @@ const BranzoletkiStal = [
    {
     "id": "34148",
     "name": "Bransoletka na rękę - Stal - Złota kuleczka",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "/product/34148",
@@ -3533,7 +3533,7 @@ const BranzoletkiStal = [
    {
     "id": "19425",
     "name": "Bransoletka - Stal - Pioruny",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "/product/19425",
@@ -4199,7 +4199,7 @@ const BranzoletkiStal = [
     {
     "id": "34572",
     "name": "Bransoletka na rękę - Stal - Podwójna z cyrkoniami",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/podwojna-bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-bst1661.html",
@@ -4571,7 +4571,7 @@ const BranzoletkiStal = [
     "id": "34413",
     "name": "Bransoletka na rękę - Stal - Mini perełki",
     "price": "54.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79.99 zł",
     "category": "stal",
     "subCategory": "fashion",
     "url": "/product/34413",

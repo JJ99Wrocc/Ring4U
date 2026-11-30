@@ -329,7 +329,7 @@
   {
     "id": "20734",
     "name": "Bransoletka na stopę - Fashion - Fioletowe koraliki",
-    "price": "74.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "sztuczna",
     "subCategory": "fashion",

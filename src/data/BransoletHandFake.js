@@ -32,7 +32,7 @@ const bransoletkaRekaSztuczna = [
   {
     "id": "31572",
     "name": "Bransoletka - Fashion - Hawajski z kwiatem róowym",
-    "price": "72.99 zł",
+    "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "sztuczna",
     "subCategory": "fashion",
@@ -407,7 +407,7 @@ const bransoletkaRekaSztuczna = [
     "id": "10859",
     "name": "BRANSOLETKA - Fashion - Lotos Błękitna",
     "price": "64.99 zł",
-    "oldPrice": "74.99 zł",
+    "oldPrice": "79,99 zł",
     "category": "sztuczna",
     "subCategory": "fashion",
     "url": "/product/10859",
