@@ -375,6 +375,7 @@ console.log("cena do HotPay:", cena);
   <>
     <hr className="order-line" />
     <p className="Payment-method big-letter-order">PŁATNOŚĆ</p>
+    <p className="payment-instructions">Wybierz sposób płatności aby przejść dalej</p>
     <PaymentMethods
       selected={selectedPaymentMethod}
       onSelect={setSelectedPaymentMethod}

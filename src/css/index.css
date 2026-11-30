@@ -330,7 +330,9 @@ font-weight: bold;
   width: 80%;
   margin: 35px 0;
 }
-
+.order-product{
+  width: 100% !important;
+}
 .checkbox-box{
   width: 20px;
   height: 20px;
@@ -338,7 +340,10 @@ font-weight: bold;
  
   cursor: pointer;
 }
-
+.ui.segment{
+  background:  linear-gradient(274deg, #1a1a1e 0%, #2a2a32 70%, #121215 100%) !important;
+  color: #bc9600 !important;
+}
 .delivery-boxes.selected {
   border-color: green;
   background-color: #e0ffe0;

@@ -81,6 +81,7 @@
     color: #bc9600 !important;
   }
   .big-letter-order{
+    text-align: center !important;
     font-size: 20px;
     margin: 15px 0;
     font-weight: bold;
@@ -88,6 +89,11 @@
   } 
   .email{
     width: 70%;
+  }
+  .payment-instructions{
+    color:#bc9600 !important;
+    font-size: 12px !important;
+    text-align: center !important;
   }
   .order-input{
     
@@ -264,8 +270,12 @@
           font-size: 12.5px;
 
           }
+          
     }
     @media(max-width:576px ) {
+      .payment-instructions{
+        font-size: 11px !important;
+      }
       .order-box2{
         padding: -10px !important;
       }

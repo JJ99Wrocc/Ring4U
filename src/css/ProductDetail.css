@@ -99,18 +99,6 @@ h1{
   background-color: none;
 }
 
-.segment-product-detail-amount select,.ui.segment:last-child {
-  position: absolute;
-  top:270px !important;
-  right:250px !important;
- width: 80px !important;
-   background: linear-gradient(274deg, #1a1a1e 0%, #2a2a32 10%, #121215 100%) !important;
-  color:#bc9600;
-  /* padding: 0.4rem 0.8rem !important; */
-  border-radius: 8px;
-  border: none;
-cursor: pointer;
-}
 
 
 .product-add-btn {
