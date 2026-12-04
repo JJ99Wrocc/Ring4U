@@ -42,6 +42,10 @@ body{
 .h5-ear-rings{
     color: #bc9600 !important;
     font-size: 17px !important;
+    text-transform: lowercase !important;
+}
+.h5-ear-rings::first-letter{
+    text-transform: uppercase !important;
 }
 /* 4. DEKORACYJNA LINIA POD TYTUŁEM (MINIMAL) */
 .ear-rings-title::after {

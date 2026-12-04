@@ -375,7 +375,7 @@ console.log("cena do HotPay:", cena);
   <>
     <hr className="order-line" />
     <p className="Payment-method big-letter-order">PŁATNOŚĆ</p>
-    <p className="payment-instructions">Wybierz sposób płatności aby przejść dalej</p>
+    <p className="payment-instructions">Wybierz sposób płatności, aby przejść dalejR</p>
     <PaymentMethods
       selected={selectedPaymentMethod}
       onSelect={setSelectedPaymentMethod}
@@ -403,7 +403,7 @@ console.log("cena do HotPay:", cena);
                   <div className="order-total-cost">{finalTotalCost} zł</div>
                 </div>
                 <div className="shipping-summary">
-                  <div>dostawa </div>
+                  <div>dostawa: </div>
                   <div>{shipping}</div>
                 </div>
                 <div>

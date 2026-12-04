@@ -53,7 +53,7 @@ const PaymentWithProduct = () => {
       <div className="payment-left beyond768a">
         <div className="payment-left-title">TWÓJ KOSZYK</div>
         <p className="payment-left-title-p">
-          Łącznie {selectedCount} sztuk{" "}
+          Łącznie {selectedCount} szt.{" "}
           <span style={{ fontWeight: "bold" }}>
             {totalCost === 0
               ? "0.00zł"
@@ -149,7 +149,7 @@ const PaymentWithProduct = () => {
             style={{ marginBottom: "30px", marginTop: "20px" }}
             aria-label="Zakończ transakcję"
           >
-            ZAKOŃCZ TRANZAKCJE
+            ZAKOŃCZ TRANSAKCJE
           </button>
         </div>
       </div>

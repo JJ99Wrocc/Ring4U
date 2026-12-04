@@ -29,7 +29,7 @@ const BranzoletkiStal = [
   
   {
     "id": "29356",
-    "name": "Bransoletka na rękę - Stal - Cięka kokardka",
+    "name": "Bransoletka na rękę - Stal - Cienka kokardka",
     "price": "79.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",

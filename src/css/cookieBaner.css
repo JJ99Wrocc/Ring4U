@@ -73,25 +73,25 @@
 
 /* PRZYCISK AKCEPTACJI - CZYSTA BIEL */
 .cookie-accept {
-    background-color: #ffffff !important;
-    color: #000000 !important;
+    background:linear-gradient(274deg,#1a1a1e,#2a2a32 70%,#121215)!important;
+    color: #bc9600 !important;
 }
 
 .cookie-accept:hover {
-    background-color: #f0f0f0 !important;
+    background:linear-gradient(274deg,#2a2a32,#1a1a1e 70%,#121215)!important;
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
 }
 
 /* PRZYCISK ODMOWY - GHOST BUTTON */
 .cookie-decline {
-    background-color: rgba(255, 255, 255, 0.05) !important;
+    background:linear-gradient(274deg,#1a1a1e,#2a2a32 70%,#121215)!important;
     color: #ffffff !important;
     border: 1px solid rgba(255, 255, 255, 0.1) !important;
 }
 
 .cookie-decline:hover {
-    background-color: rgba(255, 255, 255, 0.1) !important;
+    background:linear-gradient(274deg,#2a2a32,#1a1a1e 70%,#121215)!important;
     border-color: rgba(255, 255, 255, 0.3) !important;
 }
 

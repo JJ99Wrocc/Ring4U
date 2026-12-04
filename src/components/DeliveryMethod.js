@@ -95,7 +95,7 @@ const getDeliveryPrice = (method) => {
       >
 
 
-        <p>Data dostawy do paczkomatu Inpost (time)</p>
+        <p>Paczkomat InPost (dostawa 1–2 dni robocze)</p>
 
 
 
@@ -195,7 +195,7 @@ const getDeliveryPrice = (method) => {
       >
 
 
-        <p>Data dostawy do paczkomatu DHL (time)</p>
+        <p>Paczkomat DHL (dostawa 1–2 dni robocze)</p>
 
 
 
@@ -293,7 +293,7 @@ const getDeliveryPrice = (method) => {
 
       >
 
-        <p>Dostawa kurierska Inpost</p>
+        <p>Dostawa kurierska InPost</p>
 
         <p>{getDeliveryPrice("kurier-inpost")}</p>
 

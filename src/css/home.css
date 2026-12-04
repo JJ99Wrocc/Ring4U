@@ -88,7 +88,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 240px; /* Nieco szerszy dla prestiżu */
+    width: 260px; /* Nieco szerszy dla prestiżu */
     height: 55px; /* Wyższy button = droższy look */
     text-decoration: none;
     text-transform: uppercase;
@@ -192,7 +192,7 @@
   @media(max-width:1200px){
 
       .header-button{
-font-size: 12px;   width: 200px; height: 60px;
+font-size: 12px;   width: 220px; height: 60px;
       }
          .header-text{
         font-size: 38px !important;
@@ -208,7 +208,7 @@ font-size: 12px;   width: 200px; height: 60px;
   height: 600px;}
        .header-button{
         top: 60%;
-        font-size: 13px;   width: 180px; height: 60px;
+        font-size: 13px;   width: 200px; height: 60px;
               }
         
            

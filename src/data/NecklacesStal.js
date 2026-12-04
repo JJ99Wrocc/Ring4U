@@ -9,7 +9,7 @@ const necklaceStal = [
 // POZŁACANE
   {
     id: "33881",
-    name: "Naszyjnik stal chirurgiczna - ZAWIJANY",
+    name: "Naszyjnik stal chirurgiczna – Zawijany",
     price: "64.99 zł",
     oldPrice: "84.99 zł",
     "category": "stal",
@@ -23,7 +23,7 @@ const necklaceStal = [
   },
   {
     id: "33883",
-    name: "Naszyjnik stal chirurgiczna - DWIE ZŁOTE KROPLE",
+    name: "Naszyjnik stal chirurgiczna - dwie złote krople",
     price: "69.99 zł",
     
     "category": "stal",
@@ -37,7 +37,7 @@ const necklaceStal = [
   },
   {
     id: "19141",
-    name: "Naszyjnik stal chirurgiczna - SERCE LOVE",
+    name: "Naszyjnik stal chirurgiczna - serce love",
     price: "79.99 zł",
     category: "stal",
     subCategory: "pozlacane",
@@ -53,7 +53,7 @@ const necklaceStal = [
   },  
  {
     "id": "34647",
-    "name": " Naszyjnik stal chirurgiczna -  BIALA PERLA",
+    "name": "Naszyjnik stal chirurgiczna – biała perła",
     "price": "79,99 zł",
     "oldPrice": "99.99 zł",
     "category": "stal",
@@ -73,7 +73,7 @@ const necklaceStal = [
    
    {
     id: "19334",
-    name: "Naszyjnik stal chirurgiczna - SKRZYDŁO ASTERIXA",
+    name: "Naszyjnik stal chirurgiczna - skrzydło Asterixa",
     price: "69.99 zł",
     category: "stal",
     subCategory: "pozlacane",
@@ -90,7 +90,7 @@ const necklaceStal = [
 
   {
     id: "9350",
-    name: "Naszyjnik stal chirurgiczna - ŁAŃCUSZEK BIAŁE",
+    name: "Naszyjnik stal chirurgiczna - łańczuszek białe",
     price: "89.99 zł",
     category: "stal",
     subCategory: "srebro",
@@ -107,7 +107,7 @@ const necklaceStal = [
   
   {
     id: "22601",
-    name: "Naszyjnik stal chirurgiczna - Z ZIELONYM KAMYKIEM",
+    name: "Naszyjnik stal chirurgiczna - z zielonym kamieniem",
     price: "79.99 zł",
     category: "stal",
     subCategory: "pozlacane",
@@ -125,7 +125,7 @@ const necklaceStal = [
 
   {
     id: "23687",
-    name: "Naszyjnik stal chirurgiczna - KLEPSYDRY",
+    name: "Naszyjnik stal chirurgiczna - klepsydra",
     price: "99.99 zł",
     category: "stal",
     subCategory: "pozlacane",
@@ -384,7 +384,7 @@ const necklaceStal = [
   },
   {
     "id": "34162",
-    "name": " Naszyjnik stal chirurgiczna -  BIAŁA PERŁA",
+    "name": " Naszyjnik stal chirurgiczna - biała perła",
     "price": "79.99 zł",
     
     "category": "stal",
@@ -1713,7 +1713,7 @@ const necklaceStal = [
   },
   {
     "id": "34611",
-    "name": " Naszyjnik stal chirurgiczna -  BIAŁA MIŁOŚĆ",
+    "name": " Naszyjnik stal chirurgiczna -  biała miłość",
     "price": "79.99 zł",
     "oldPrice": "89.99 zł",
     "category": "stal",
@@ -2080,7 +2080,7 @@ const necklaceStal = [
 
   {
     "id": "34368",
-    "name": " Naszyjnik stal chirurgiczna -  BIAŁA ZAMIEĆ",
+    "name": " Naszyjnik stal chirurgiczna -  biała zamieć",
     "price": "89.99 zł",
     "category": "stal",
     "subCategory": "kwiaty",
@@ -2319,7 +2319,7 @@ const necklaceStal = [
   },
   {
     "id": "34619",
-    "name": " Naszyjnik stal chirurgiczna -  KONICZYNA BIAŁA 13mm",
+    "name": " Naszyjnik stal chirurgiczna -  koniczyna biała 13mm",
     "price": "65.38 zł",
     "oldPrice": "75.38 zł",
     "category": "stal",
@@ -2529,7 +2529,7 @@ const necklaceStal = [
   },
  {
     "id": "34098",
-    "name": " Naszyjnik stal chirurgiczna -  BIAŁA KONICZYNA I GWIAZDA",
+    "name": " Naszyjnik stal chirurgiczna -  biała koniczyna i gwiazda",
     "price": "69.99zł",
     
     "category": "stal",
@@ -2553,7 +2553,7 @@ const necklaceStal = [
   },
   {
     "id": "34099",
-    "name": " Naszyjnik stal chirurgiczna -  KONICZYNA BIAŁA MATOWA",
+    "name": " Naszyjnik stal chirurgiczna - koniczyna biała matowa",
     "price": "64.99 zł",
     "oldPrice": "79.99 zł",
     "category": "stal",
@@ -2749,7 +2749,7 @@ const necklaceStal = [
   },
  {
     "id": "34098",
-    "name": " Naszyjnik stal chirurgiczna -  BIAŁA KONICZYNA Z GWIAZDKĄ",
+    "name": " Naszyjnik stal chirurgiczna -  biała koniczynka i gwiazdka",
     "price": "89.99 zł",
     "category": "stal",
     subCategory: "kwiaty",

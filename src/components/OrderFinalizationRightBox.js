@@ -107,7 +107,7 @@ const OrderFinalizationRightBox = () => {
       </div>
 
       <div className="shipping-summary">
-        <div>dostawa </div>
+        <div>dostawa: </div>
         <div aria-label={`Koszt dostawy: ${shipping}`}>{shipping}</div>
       </div>
 
