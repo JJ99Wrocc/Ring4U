@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.5dcfacfd.css",
-    "main.js": "/static/js/main.9d63f967.js",
+    "main.css": "/static/css/main.5e0b5474.css",
+    "main.js": "/static/js/main.03d46dfc.js",
     "static/js/453.e8ec925d.chunk.js": "/static/js/453.e8ec925d.chunk.js",
     "static/media/Pierscionek.png": "/static/media/Pierscionek.978af942031fc6805e27.png",
     "static/media/Header-img 1490px.webp": "/static/media/Header-img 1490px.2ab85d1d3b0fc3fc99a3.webp",
@@ -9,12 +9,12 @@
     "static/media/hotpay-logo.webp": "/static/media/hotpay-logo.15a1ec354bf5153c43ab.webp",
     "index.html": "/index.html",
     "static/media/blik-logo.webp": "/static/media/blik-logo.c5e3c4421dd71c8a3f4d.webp",
-    "main.5dcfacfd.css.map": "/static/css/main.5dcfacfd.css.map",
-    "main.9d63f967.js.map": "/static/js/main.9d63f967.js.map",
+    "main.5e0b5474.css.map": "/static/css/main.5e0b5474.css.map",
+    "main.03d46dfc.js.map": "/static/js/main.03d46dfc.js.map",
     "453.e8ec925d.chunk.js.map": "/static/js/453.e8ec925d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.5dcfacfd.css",
-    "static/js/main.9d63f967.js"
+    "static/css/main.5e0b5474.css",
+    "static/js/main.03d46dfc.js"
   ]
 }
