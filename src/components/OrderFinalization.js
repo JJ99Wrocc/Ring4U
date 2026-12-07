@@ -181,10 +181,10 @@ const handleDeliverySelect = (method) => {
   };
 
   const handleOrderSubmit = async () => {
-    if (!auth.currentUser) {
-      alert("Musisz być zalogowany, aby złożyć zamówienie!");
-      return;
-    }
+    // if (!auth.currentUser) {
+    //   alert("Musisz być zalogowany, aby złożyć zamówienie!");
+    //   return;
+    // }
     if (!isEmailValid || !isNextValid || !selectedDeliveryMethod || !selectedPaymentMethod) {
       alert("Uzupełnij wszystkie dane, aby złożyć zamówienie.");
       return;
