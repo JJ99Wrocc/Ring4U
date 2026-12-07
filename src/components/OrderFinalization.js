@@ -191,25 +191,34 @@ const handleDeliverySelect = (method) => {
     }
     setLoading(true);
     try {
-      const userId = auth.currentUser.uid;
-      
-      const orderReference = await addDoc(collection(db, "users", userId, "orders"), {
+      const user = auth.currentUser;
+      const isGuest = !user;
+
+      const orderPayload = {
         orderDate: Timestamp.now(),
         status: "processing",
+        isGuestOrder: isGuest,
+        userId: user ? user.uid : null,
         products: selectedProducts.filter((product) => product.selected),
         customer: orderData,
         deliveryMethod: selectedDeliveryMethod,
         paymentMethod: selectedPaymentMethod,
         totalCost: finalTotalCost
-      });
+      };
 
-      await addDoc(collection(db, "userMessages", userId, "messages"), {
-        title: "Zamówienie złożone",
-        content: "Twoje zamówienie zostało przyjęte i jest w realizacji.",
-        status: "unread",
-        orderId: orderReference.id,
-        createdAt: Timestamp.now()
-      });
+      const orderReference = user
+        ? await addDoc(collection(db, "users", user.uid, "orders"), orderPayload)
+        : await addDoc(collection(db, "guestOrders"), orderPayload);
+
+      if (user) {
+        await addDoc(collection(db, "userMessages", user.uid, "messages"), {
+          title: "Zamówienie złożone",
+          content: "Twoje zamówienie zostało przyjęte i jest w realizacji.",
+          status: "unread",
+          orderId: orderReference.id,
+          createdAt: Timestamp.now()
+        });
+      }
    try {
   console.log("START EMAILJS");
 
