@@ -1689,8 +1689,8 @@ const necklaceStal = [
 {
     "id": "34610",
     "name": " Naszyjnik stal chirurgiczna -  DLA UKOCHANEJ",
-    "price": "79.99 zł",
-    "oldPrice": "84.99 zł",
+    "price": "69.99 zł",
+    "oldPrice": "99.99 zł",
     "category": "stal",
     "subCategory": "serca-kokardy",
     "url": "https://hurt.ecarla.pl/pl/naszyjniki/podwojny-naszyjnik-stal-szlachetna-pozlacana-14k-zlotem-serce-cyrkonie-nst2314.html",

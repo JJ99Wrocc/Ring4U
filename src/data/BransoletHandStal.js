@@ -2900,7 +2900,8 @@ const BranzoletkiStal = [
     {
     "id": "34520",
     "name": "Bransoletka na rękę - Stal - Gruba obręcz",
-    "price": "94.99 zł",
+    "price": "79.99 zł",
+    "oldPrice": "99.99 zł",
     "category": "stal",
     "subCategory": "pozlacane",
     "url": "https://hurt.ecarla.pl/pl/bransoletki/bransoletka-na-reke-stal-chirurgiczna-pozlacana-14k-zlotem-obrecz-bst1727.html",
