@@ -55,7 +55,7 @@
               {/* <li role="none"><Link to="/zakupy" role="menuitem">Zakupy</Link></li> */}
               <li role="none"><Link to="/kolczyki" role="menuitem">Kolczyki</Link></li>
               <li role="none"><Link to="/naszyjniki" role="menuitem">Naszyjniki</Link></li>
-              <li role="none"><Link to="/bransoletkiDlon" role="menuitem">Bransoletki Dłoń</Link></li>
+              <li role="none"><Link to="/bransoletkiDlon" role="menuitem">Bransoletki na dłoń</Link></li>
               <li role="none"><Link to="/bransoletkiStopa" role="menuitem">Bransoletki na kostke</Link></li>
             </ul>
           </div>
